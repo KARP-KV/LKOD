@@ -10252,14 +10252,14 @@
       "identifier": "https://www.arcgis.com/home/item.html?id=464108d64a93430083119bfb0845af3c&sublayer=3",
       "landingPage": "https://www.datazapad.cz/datasets/464108d64a93430083119bfb0845af3c_3",
       "title": "Zámky v Karlovarském kraji",
-      "description": "<p>Datová sada obsahuje kromě specifikace umístění a adresy rovněž informace o přístupnosti a vstupu, provozovateli zámku (identifikační číslo, právní formu, sídlo, kód adresy, ID datové schránky), webové stránky, kontaktní e-mail a telefonní kontakt, pokud jsou k dispozici. Souřadnicový systém je použit WGS 1984.</p><p>Původním zdrojem dat je Živý kraj - Destinační agentura pro Karlovarský kraj, z.s.</p>",
+      "description": "<div style=\"font-family:&apos; font-size:14px; font-style:normal; font-weight:400; line-height:20px;\"><span style=\"font-family:Verdana; font-size:14px;\">Datová sada obsahuje přehled zámků a zřícenin zámků na území Karlovarského kraje, včetně jejich prostorové lokalizace a adresních údajů. Součástí datové sady jsou také informace o přístupnosti objektu a podmínkách vstupu, údaje o provozovateli zámku (název, identifikační číslo, právní forma, sídlo, kód adresního místa a identifikátor datové schránky), kontaktní údaje (webové stránky, e-mailová adresa a telefonní číslo, jsou-li k dispozici) a další doplňující informace. Prostorová data jsou vedena v souřadnicovém systému WGS 1984.</span></div><div style=\"font-family:&apos; font-size:14px; font-style:normal; font-weight:400; line-height:20px;\"><span style=\"font-family:Verdana; font-size:14px;\">Zdrojem dat je Krajské inovační centrum Karlovarského kraje, p.o.</span></div>",
       "keyword": [
         "zámek",
         "Karlovarský kraj",
         "zřícenina"
       ],
       "issued": "2024-08-28T07:33:16.000Z",
-      "modified": "2026-02-26T10:33:37.000Z",
+      "modified": "2026-12-01T10:45:32.000Z",
       "publisher": {
         "name": "Krajské inovační centrum Karlovarského kraje"
       },
@@ -10280,17 +10280,24 @@
           "CreaTime": 9275000,
           "ArcGISFormat": 1,
           "ArcGISProfile": "INSPIRE",
-          "SyncOnce": "TRUE"
+          "SyncOnce": "TRUE",
+          "DataProperties": {
+            "itemProps": {
+              "portalDetails": {
+                "thumbnailURL": "https://www.arcgis.com/sharing/rest/content/items/464108d64a93430083119bfb0845af3c/info/thumbnail/thumbnail.png"
+              }
+            }
+          }
         },
         "dataIdInfo": {
-          "idAbs": "<p>Datová sada obsahuje kromě specifikace umístění a adresy rovněž informace o přístupnosti a vstupu, provozovateli zámku (identifikační číslo, právní formu, sídlo, kód adresy, ID datové schránky), webové stránky, kontaktní e-mail a telefonní kontakt, pokud jsou k dispozici. Souřadnicový systém je použit WGS 1984.</p><p>Původním zdrojem dat je Živý kraj - Destinační agentura pro Karlovarský kraj, z.s.</p>",
+          "idAbs": "<div style=\"font-family:&apos; font-size:14px; font-style:normal; font-weight:400; line-height:20px;\"><span style=\"font-family:Verdana; font-size:14px;\">Datová sada obsahuje přehled zámků a zřícenin zámků na území Karlovarského kraje, včetně jejich prostorové lokalizace a adresních údajů. Součástí datové sady jsou také informace o přístupnosti objektu a podmínkách vstupu, údaje o provozovateli zámku (název, identifikační číslo, právní forma, sídlo, kód adresního místa a identifikátor datové schránky), kontaktní údaje (webové stránky, e-mailová adresa a telefonní číslo, jsou-li k dispozici) a další doplňující informace. Prostorová data jsou vedena v souřadnicovém systému WGS 1984.</span></div><div style=\"font-family:&apos; font-size:14px; font-style:normal; font-weight:400; line-height:20px;\"><span style=\"font-family:Verdana; font-size:14px;\">Zdrojem dat je Krajské inovační centrum Karlovarského kraje, p.o.</span></div>",
           "idCitation": {
             "resTitle": {
               "#value": "Zámky v Karlovarském kraji",
               "@_Sync": "FALSE"
             },
             "date": {
-              "reviseDate": "2025-09-16T11:42:11"
+              "reviseDate": "2026-12-01T11:43:42"
             },
             "citId": {
               "identCode": "publication"
@@ -10345,17 +10352,17 @@
                 "@_Sync": "FALSE"
               },
               "date": {
-                "pubDate": "2008-06-01T00:00:00"
+                "pubDate": "2008-06-01T00:00:00",
+                "reviseDate": "2026-12-01T11:43:12"
               }
             },
             "keyword": [
               "zámek",
-              "Karlovarský kraj",
-              "zřícenina"
+              "zřícenina",
+              "Karlovarský kraj"
             ]
           },
-          "idPurp": "Přehled zámků a jejich zřícenin v Karlovarském kraji.",
-          "idCredit": "Živý kraj – Destinační agentura pro Karlovarský kraj, z.s.",
+          "idPurp": "Přehled zámků a zřícenin zámků v Karlovarském kraji.",
           "resConst": [
             {
               "LegConsts": {
@@ -10399,18 +10406,11 @@
               "@_value": "003"
             }
           },
-          "tpCat": [
-            {
-              "TopicCatCd": {
-                "@_value": "016"
-              }
-            },
-            {
-              "TopicCatCd": {
-                "@_value": "017"
-              }
+          "tpCat": {
+            "TopicCatCd": {
+              "@_value": "017"
             }
-          ]
+          }
         },
         "mdLang": {
           "languageCode": {
@@ -10425,8 +10425,13 @@
         },
         "mdChar": {
           "CharSetCd": {
+            "@_Sync": "FALSE",
             "@_value": "004"
           }
+        },
+        "mdDateSt": {
+          "#value": "2026-12-01",
+          "@_Sync": "FALSE"
         },
         "mdContact": {
           "rpCntInfo": {
@@ -10450,7 +10455,7 @@
             }
           },
           "dataLineage": {
-            "statement": "Data Živého kraje - Destinační agentury pro Karlovarský kraj, z.s. a Krajského inovačního centra Karlovarského kraje, p.o."
+            "statement": "Data Krajského inovačního centra Karlovarského kraje, p.o."
           },
           "report": {
             "measResult": {
@@ -10465,13 +10470,6 @@
                   }
                 }
               }
-            }
-          }
-        },
-        "distInfo": {
-          "distTranOps": {
-            "onLineSrc": {
-              "linkage": "https://services-eu1.arcgis.com/rWPztfBz4QnSDpfD/arcgis/rest/services/Z%C3%A1mky_v_Karlovarsk%C3%A9m_kraji_WFL1/FeatureServer"
             }
           }
         },
@@ -22875,7 +22873,7 @@
         "sokol"
       ],
       "issued": "2026-11-30T09:56:54.000Z",
-      "modified": "2026-11-30T10:34:54.000Z",
+      "modified": "2026-12-01T10:48:34.000Z",
       "publisher": {
         "name": "Krajské inovační centrum Karlovarského kraje"
       },
@@ -28819,7 +28817,7 @@
         "rybolov"
       ],
       "issued": "2026-11-24T09:11:33.000Z",
-      "modified": "2026-11-24T09:40:35.000Z",
+      "modified": "2026-12-01T10:49:07.000Z",
       "publisher": {
         "name": "Krajské inovační centrum Karlovarského kraje"
       },
